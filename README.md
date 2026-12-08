@@ -1,1 +1,1 @@
-# e-journali
+# e-journal
